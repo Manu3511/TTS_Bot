@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Credentials
+credentials.json
+
+# Generated audio
+static/audio/
+
+# Logs
+server_debug.log
